@@ -1,0 +1,5 @@
+{
+  "name": "GeoFlow Studio",
+  "description": "A parametric geometric design tool inspired by Grasshopper. Create shapes on a canvas using a visual node-based editor.",
+  "requestFramePermissions": []
+}
